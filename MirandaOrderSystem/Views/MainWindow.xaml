@@ -1,0 +1,44 @@
+﻿<Window x:Class="MirandaOrderSystem.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Ordering System" Width="900" Height="550">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="2*" />
+            <ColumnDefinition Width="3*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- Left Panel (Orders List) -->
+        <StackPanel Grid.Column="0" Margin="8">
+            <Button Content="Refresh" Command="{Binding RefreshCommand}" Margin="0 0 0 8" />
+            <Button Content="Create" Command="{Binding CreateCommand}" Margin="0 0 0 8" />
+
+            <ListBox ItemsSource="{Binding Orders}"
+                     SelectedItem="{Binding SelectedOrder}"
+                     DisplayMemberPath="CustomerName" />
+        </StackPanel>
+
+        <!-- Right Panel (Order Details) -->
+        <StackPanel Grid.Column="1" Margin="8" DataContext="{Binding SelectedOrder}">
+            <TextBlock Text="Customer Name" />
+            <TextBox Text="{Binding CustomerName, Mode=TwoWay}" />
+
+            <TextBlock Text="Total" Margin="0 8 0 0" />
+            <TextBox Text="{Binding Total, Mode=TwoWay}" />
+
+            <TextBlock Text="Notes" Margin="0 8 0 0" />
+            <TextBox Text="{Binding Notes, Mode=TwoWay}" Height="80" TextWrapping="Wrap" />
+
+            <StackPanel Orientation="Horizontal" Margin="0 12 0 0">
+                <Button Content="Edit"
+                        Command="{Binding DataContext.UpdateOrderCommand, RelativeSource={RelativeSource AncestorType=Window}}"
+                        Margin="0 0 8 0" />
+
+                <Button Content="Delete"
+                        Command="{Binding DataContext.DeleteOrderCommand, RelativeSource={RelativeSource AncestorType=Window}}" />
+            </StackPanel>
+        </StackPanel>
+
+    </Grid>
+</Window>

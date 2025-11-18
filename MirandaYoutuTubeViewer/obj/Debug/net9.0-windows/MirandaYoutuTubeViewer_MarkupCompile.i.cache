@@ -1,0 +1,20 @@
+﻿MirandaYoutuTubeViewer
+1.0.0.0
+
+winexe
+C#
+.cs
+C:\Users\Administrator\Desktop\IPT101 PAPUSH\MirandaOrderSystem\MirandaYoutuTubeViewer\obj\Debug\net9.0-windows\
+MirandaYoutuTubeViewer
+none
+false
+TRACE;DEBUG;NET;NET9_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+C:\Users\Administrator\Desktop\IPT101 PAPUSH\MirandaOrderSystem\MirandaYoutuTubeViewer\App.xaml
+8-1777334405
+
+35147052527
+258-354659880
+Components\YouTubeViewerDetailsForm.xaml;Components\YouTubeViewersDetails.xaml;Components\YouTubeViewersListing.xaml;Components\YouTubeViewersListingItem.xaml;MainWindow.xaml;Views\AddYouTubeViewerView.xaml;Views\EditYouTubeViewerView.xaml;Views\YouTubeViewersView.xaml;
+
+False
+

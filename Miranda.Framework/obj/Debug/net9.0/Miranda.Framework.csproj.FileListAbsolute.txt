@@ -1,0 +1,5 @@
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\Miranda.Framework\obj\Debug\net9.0\Miranda.Framework.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\Miranda.Framework\obj\Debug\net9.0\Miranda.Framework.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\Miranda.Framework\obj\Debug\net9.0\Miranda.Framework.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\Miranda.Framework\obj\Debug\net9.0\Miranda.Framework.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\Miranda.Framework\obj\Debug\net9.0\Miranda.Framework.csproj.CoreCompileInputs.cache

@@ -1,0 +1,10 @@
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\OrderDatabase\bin\Debug\OrderDatabase.dacpac
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\OrderDatabase\bin\Debug\OrderDatabase.dll
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\OrderDatabase\bin\Debug\OrderDatabase.pdb
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\OrderDatabase\obj\Debug\OrderDatabase.sqlproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\OrderDatabase\obj\Debug\Model.xml
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\OrderDatabase\obj\Debug\refactor.xml
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\OrderDatabase\obj\Debug\postdeploy.sql
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\OrderDatabase\obj\Debug\predeploy.sql
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\OrderDatabase\obj\Debug\OrderDatabase.dll
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\OrderDatabase\obj\Debug\OrderDatabase.pdb

@@ -1,0 +1,13 @@
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\MirandaYoutuTubeViewer\obj\Debug\net9.0-windows\MirandaYoutuTubeViewer.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\MirandaYoutuTubeViewer\obj\Debug\net9.0-windows\Components\YouTubeViewerDetailsForm.g.cs
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\MirandaYoutuTubeViewer\obj\Debug\net9.0-windows\Components\YouTubeViewersDetails.g.cs
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\MirandaYoutuTubeViewer\obj\Debug\net9.0-windows\Components\YouTubeViewersListing.g.cs
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\MirandaYoutuTubeViewer\obj\Debug\net9.0-windows\Components\YouTubeViewersListingItem.g.cs
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\MirandaYoutuTubeViewer\obj\Debug\net9.0-windows\MainWindow.g.cs
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\MirandaYoutuTubeViewer\obj\Debug\net9.0-windows\Views\AddYouTubeViewerView.g.cs
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\MirandaYoutuTubeViewer\obj\Debug\net9.0-windows\Views\EditYouTubeViewerView.g.cs
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\MirandaYoutuTubeViewer\obj\Debug\net9.0-windows\Views\YouTubeViewersView.g.cs
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\MirandaYoutuTubeViewer\obj\Debug\net9.0-windows\App.g.cs
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\MirandaYoutuTubeViewer\obj\Debug\net9.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\MirandaYoutuTubeViewer\obj\Debug\net9.0-windows\MirandaYoutuTubeViewer_MarkupCompile.cache
+C:\Users\Administrator\Desktop\A'LFJLSAJ\MirandaOrderSystem\MirandaYoutuTubeViewer\obj\Debug\net9.0-windows\MirandaYoutuTubeViewer_MarkupCompile.lref
